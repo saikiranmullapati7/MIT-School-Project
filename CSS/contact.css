@@ -1,0 +1,302 @@
+/* Header */
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f4f8;
+        color: #333;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 40px;
+        background-color: maroon;
+        box-shadow: 0 2px 8px rgba (0, 0, 0, 0.1);
+      }
+      .nav-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 20px;
+        font-weight: bold;
+        color: white;
+      }
+
+       .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: whitesmoke;
+        font-size: 15px;
+      }
+
+      /* contact */
+      /* CONTACT PAGE */
+      .contact-wrapper {
+        display: flex;
+        gap: 40px;
+        padding: 50px 40px;
+        background-color: #D4A853;
+        min-height: 90vh;
+        align-items: flex-start;
+      }
+
+      .contact-left {
+        flex: 1;
+        background-color: white;
+        border-radius: 10px;
+      }
+
+      .contact-left h2 {
+        font-size: 28px;
+        color: #1a1;
+        margin-bottom: 8px;
+      }
+
+      .contact-subtitle {
+        color: white;
+        font-size: 14px;
+        margin-bottom: 30px;
+      }
+      .contact-subtitle1 {
+        color: blue;
+        font-size: 14px;
+        margin-bottom: 30px;
+      }
+
+      .contact-info-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 0;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .info-icon {
+        font-size: 22px;
+        margin-top: 2px;
+      }
+
+      .contact-info-item h4 {
+        font-size: 15px;
+        color: #1a1a2e;
+        margin-bottom: 6px;
+      }
+
+      .contact-info-item p,
+      .contact-info-item a {
+        font-size: 14px;
+        color: #555;
+        text-decoration: none;
+        line-height: 1.7;
+        display: block;
+      }
+
+      .contact-info-item a:hover {
+        color: #1a73e8;
+      }
+
+      /* RIGHT FORM */
+      .contact-right {
+        flex: 1.2;
+        background-color: gray;
+        padding: 36px;
+        border-radius: 12px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      }
+
+      .contact-right h2 {
+        font-size: 26px;
+        color: #1a1a2e;
+        margin-bottom: 8px;
+      }
+
+      .form-row {
+        display: flex;
+        gap: 16px;
+        margin-bottom: 16px;
+      }
+
+      .form-group {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .form-group label {
+        font-size: 13px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .optional {
+        color: #999;
+        font-weight: normal;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        padding: 10px 14px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 14px;
+        color: #333;
+        outline: none;
+        width: 100%;
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        border-color: #1a73e8;
+      }
+
+      .form-group textarea {
+        resize: vertical;
+      }
+
+      .btn-submit {
+        margin-top: 16px;
+        background-color: #1a73e8;
+        color: white;
+        border: none;
+        padding: 12px 28px;
+        border-radius: 8px;
+        font-size: 15px;
+        cursor: pointer;
+        width: 100%;
+      }
+
+      .btn-submit:hover {
+        background-color: #1a3a8f;
+      }
+
+
+      /* footer */
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    .footer {
+      background: #0d0d0d;
+      color: #aaa;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 3rem 2.5rem 1.5rem;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 0.5px solid #2a2a2a;
+    }
+
+    .footer-brand h4 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-brand .tagline {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-brand p {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: #777;
+    }
+
+    .footer-brand p + p { margin-top: 0.5rem; }
+
+    .footer-brand a {
+      color: #888;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-brand a:hover { color: #fff; }
+
+    .footer-col h5 {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    .footer-col ul { list-style: none; }
+
+    .footer-col ul li { margin-bottom: 0.6rem; }
+
+    .footer-col ul li a {
+      font-size: 13.5px;
+      color: #888;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-col ul li a:hover { color: #fff; }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: #444;
+    }
+
+    .sm-row { display: flex; gap: 8px; }
+
+    .sm-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 0.5px solid #2a2a2a;
+      background: transparent;
+      color: #666;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .sm-icon:hover {
+      background: #fff;
+      color: #111;
+      border-color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .sm-icon svg { width: 15px; height: 15px; }
+
+    @media (max-width: 640px) {
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+
+      

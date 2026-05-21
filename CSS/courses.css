@@ -1,0 +1,297 @@
+/* Header */
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #D4A853 ;
+        color: #333;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 40px;
+        background-color: maroon;
+        box-shadow: 0 2px 8px rgba (0, 0, 0, 0.1);
+      }
+      .nav-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 20px;
+        font-weight: bold;
+        color: white;
+      }
+
+       .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: whitesmoke;
+        font-size: 15px;
+      }
+
+      /* Courses / Blog Section */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 40px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: maroon;
+  margin-bottom: 10px;
+}
+
+/* Each Row */
+.blog-row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ROW 1 — image LEFT, text RIGHT */
+.blog-row:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+
+/* ROW 2 — text LEFT, image RIGHT */
+.blog-row:nth-child(even) {
+  flex-direction: row;
+}
+
+/* Text Side */
+.blog-info {
+  flex: 1;
+  padding: 10px;
+}
+
+.blogicon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.blog-info h3 {
+  font-size: 1.3rem;
+  color: maroon;
+  margin-bottom: 10px;
+}
+
+.blog-info p {
+  font-size: 0.92rem;
+  color: #F1F5F9;
+  line-height: 1.8;
+}
+
+/* Image Side */
+.blog-pic {
+  flex: 1;
+}
+
+.blog-pic img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+      /* footer */
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    .footer {
+      background: #0d0d0d;
+      color: #aaa;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 3rem 2.5rem 1.5rem;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 0.5px solid #2a2a2a;
+    }
+
+    .footer-brand h4 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-brand .tagline {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-brand p {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: #777;
+    }
+
+    .footer-brand p + p { margin-top: 0.5rem; }
+
+    .footer-brand a {
+      color: #888;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-brand a:hover { color: #fff; }
+
+    .footer-col h5 {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    .footer-col ul { list-style: none; }
+
+    .footer-col ul li { margin-bottom: 0.6rem; }
+
+    .footer-col ul li a {
+      font-size: 13.5px;
+      color: #888;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-col ul li a:hover { color: #fff; }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: #444;
+    }
+
+    .sm-row { display: flex; gap: 8px; }
+
+    .sm-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 0.5px solid #2a2a2a;
+      background: transparent;
+      color: #666;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .sm-icon:hover {
+      background: #fff;
+      color: #111;
+      border-color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .sm-icon svg { width: 15px; height: 15px; }
+
+    @media (max-width: 640px) {
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+
+
+/* Gallery Section */
+.gallery-section {
+  padding: 50px 60px;
+  background-color: #fff;
+  width: 100%;
+}
+
+.gallery-section h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.gallery-section hr {
+  border: 1px solid #ccc;
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery-item {
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+}
+
+/* Each image URL directly in CSS */
+.gallery-item:nth-child(1) {
+  background-image: url("https://news.mit.edu/sites/default/files/styles/news_article__image_gallery/public/images/202509/MIT-Demo-Day-01-press_0.jpg?itok=rjwK4c9h");
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  border-radius: 8px;
+}
+
+.gallery-item:nth-child(2) {
+  background-image: url("https://c8.alamy.com/comp/BB63JP/building-10-with-the-great-dome-overlooking-killian-court-massachusetts-BB63JP.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  border-radius: 8px;
+}
+
+.gallery-item:nth-child(3) {
+  background-image: url("https://media.gettyimages.com/id/1372654253/photo/the-new-media-medicine-affective-computing-biomechatronics-lab-at-the-just-opened-media-lab.jpg?s=612x612&w=0&k=20&c=979kiFw6fFUoQ5lx2lfRCI0BuQJf3zbM9lx25f0RveU=");
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  border-radius: 8px;
+}
+
+.gallery-item:nth-child(4) {
+  background-image: url("https://listart.mit.edu/sites/default/files/styles/uncropped_100/public/media/images/architecture/gehry_stata_center_1.jpg.webp?itok=cKfxyqtO");
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  border-radius: 8px;
+}
+
+.gallery-item p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: black;
+  font-weight: bold;
+  
+}
+      

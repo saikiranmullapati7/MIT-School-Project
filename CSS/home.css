@@ -1,0 +1,470 @@
+/* Header */
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f4f8;
+        color: #333;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 40px;
+        background-color: maroon;
+        box-shadow: 0 2px 8px rgba (0, 0, 0, 0.1);
+      }
+      .nav-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 20px;
+        font-weight: bold;
+        color: white;
+      }
+
+       .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: whitesmoke;
+        font-size: 15px;
+      }
+
+      /* courses */
+      .services-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.services-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1a1a2e;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background: #8B5E3C;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 32px 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.service-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 0.9rem;
+  color: white;
+  line-height: 1.7;
+}
+
+
+
+      /* banner */
+      .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 40px;
+        gap: 40px;
+      }
+      .hero-text {
+        max-width: 500px;
+      }
+      .tag {
+        color: #1a73e8;
+        font-size: 13px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        margin-bottom: 12px;
+      }
+      .hero-text h1 {
+        font-size: 42px;
+        color: red;
+      }
+      .hero-desc {
+        color: yellow;
+        font-size: 16px;
+        margin-bottom: 28px;
+        line-height: 1.6;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 16px;
+      }
+
+      .btn-primary {
+        background-color: #1a73e8;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 6px;
+        font-size: 15px;
+        cursor: pointer;
+      }
+
+      .btn-primary:hover {
+        background-color: #1a3a8f;
+      }
+
+      .btn-secondary {
+        background-color: white;
+        color: #333;
+        border: 1px solid #ccc;
+        padding: 12px 24px;
+        border-radius: 6px;
+        font-size: 15px;
+        cursor: pointer;
+      }
+
+      .btn-secondary:hover {
+        border-color: #1a73e8;
+        color: #1a73e8;
+      }
+
+      .hero-image {
+        width: 380px;
+        height: 260px;
+        background-color: #dce8f5;
+        border-radius: 12px;
+        display: flex;
+        background-image: url("https://tiue.uz/wp-content/uploads/2024/05/photo_2024-05-15_16-57-38.jpg");
+        align-items: center;
+        justify-content: center;
+        color: #888;
+        font-size: 14px;
+        flex-shrink: 0;
+      }
+      .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 40px;
+        gap: 40px;
+        background-image: url("https://alum.mit.edu/sites/default/files/inline-images/IMG_1873.JPG_emkathan_10.14.09.JPG");
+        background-size: cover;
+        background-position: center;
+        min-height: 100vh;
+      }
+      
+      .stats {
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        padding: 40px;
+        background-color: skyblue;
+        text-align: center;
+      }
+
+      .stat-item h2 {
+        font-size: 28px;
+        color: #1a73e8;
+        background-color: yellow;
+      }
+
+      .stat-item p {
+        font-size: 14px;
+        color: #666;
+        margin-top: 4px;
+      }
+
+      .why-section {
+        padding: 60px 40px;
+        background-color: purple;
+      }
+
+      .why-section h2 {
+        font-size: 28px;
+        color: #1a1a2e;
+        margin-bottom: 30px;
+      }
+
+      .why-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+      }
+
+      .why-card {
+        flex: 1 1 calc(33% - 24px);
+        background-color: skyblue;
+        border: 1px solid #dce8f5;
+        border-radius: 12px;
+        padding: 24px;
+      }
+
+      .why-card span {
+        font-size: 28px;
+        display: block;
+        margin-bottom: 10px;
+      }
+
+      .why-card h4 {
+        font-size: 16px;
+        color: #1a1a2e;
+        margin-bottom: 8px;
+      }
+
+      .why-card p {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.6;
+      }
+      /* banner section */
+      .why-section {
+  padding: 60px 40px;
+  background-color: #D4A853;
+}
+.why-section h2 {
+  font-size: 28px;
+  color: #1a1a2e;
+  margin-bottom: 30px;
+}
+
+.why-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.why-card {
+  flex: 1 1 calc(33% - 24px);
+  background-color: #3E2723;
+  border: 1px solid #dce8f5;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.why-card h4 {
+  font-size: 16px;
+  color: white;
+  margin-bottom: 8px;
+  padding: 10px;
+}
+
+.why-card p {
+  font-size: 14px;
+  color: wheat;
+  line-height: 1.6;
+}
+
+/* img */
+.card-img {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card-1 {background-image: url("https://www.mit.edu/files/images/202605/MIT_Immune-remodeling_SLsub.jpg");}
+.card-2 {background-image: url("https://www.mit.edu/files/images/202605/MIT_CuriosityOnAMission-01-press-SLdw.jpg");}
+.card-3 {background-image: url("https://www.mit.edu/files/images/202605/MIT-Found-Energy-01-press_1.jpg");}
+.card-4 {background-image: url("https://www.mit.edu/files/images/202605/MIT-Pencil-Beam-01-press_0.jpg");}
+.card-5 {background-image: url("https://www.mit.edu/files/images/202505/Final-Thumbnails-Filehm.jpg");}
+.card-6 {background-image: url("https://www.mit.edu/files/images/202505/MIT-This-is-MIT-SLsub_0_0.jpg");}
+
+
+      /* footer */
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    .footer {
+      background: #0d0d0d;
+      color: #aaa;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 3rem 2.5rem 1.5rem;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 0.5px solid #2a2a2a;
+    }
+
+    .footer-brand h4 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-brand .tagline {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-brand p {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: #777;
+    }
+
+    .footer-brand p + p { margin-top: 0.5rem; }
+
+    .footer-brand a {
+      color: #888;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-brand a:hover { color: #fff; }
+
+    .footer-col h5 {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    .footer-col ul { list-style: none; }
+
+    .footer-col ul li { margin-bottom: 0.6rem; }
+
+    .footer-col ul li a {
+      font-size: 13.5px;
+      color: #888;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-col ul li a:hover { color: #fff; }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: #444;
+    }
+
+    .sm-row { display: flex; gap: 8px; }
+
+    .sm-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 0.5px solid #2a2a2a;
+      background: transparent;
+      color: #666;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .sm-icon:hover {
+      background: #fff;
+      color: #111;
+      border-color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .sm-icon svg { width: 15px; height: 15px; }
+
+    @media (max-width: 640px) {
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+
+    /* history */
+    .history-section {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 50px 60px;
+  background-color: #0F3460;
+  width: 100%;
+}
+
+.history-img {
+  flex: 1;
+}
+
+.history-img img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.history-text {
+  flex: 1;
+  padding-top: 10px;
+}
+
+.history-text h2 {
+  font-size: 1.5rem;
+  color: #F5A623;
+  margin-bottom: 10px;
+}
+
+.history-text hr {
+  border: 1px solid #ccc;
+  margin-bottom: 16px;
+}
+
+.history-text p {
+  font-size: 0.95rem;
+  color: white;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+      

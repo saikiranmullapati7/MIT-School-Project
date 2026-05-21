@@ -1,0 +1,375 @@
+/* Header */
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f4f8;
+        color: #333;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 40px;
+        background-color: maroon;
+        box-shadow: 0 2px 8px rgba (0, 0, 0, 0.1);
+      }
+      .nav-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 20px;
+        font-weight: bold;
+        color: white;
+      }
+
+       .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: whitesmoke;
+        font-size: 15px;
+        
+      }
+
+      /* banner */
+      .banner-img {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.banner-img img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* History Section */
+.history-section {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 50px 60px;
+  background-color: #FECA57;
+  width: 100%;
+}
+
+.history-img {
+  flex: 1;
+}
+
+.history-img img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.history-text {
+  flex: 1;
+  padding-top: 10px;
+}
+
+.history-text h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.history-text hr {
+  border: 1px solid #ccc;
+  margin-bottom: 16px;
+}
+
+.history-text p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+
+
+      
+
+      /* footer */
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    .footer {
+      background: #0d0d0d;
+      color: #aaa;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 3rem 2.5rem 1.5rem;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 0.5px solid #2a2a2a;
+    }
+
+    .footer-brand h4 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-brand .tagline {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-brand p {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: #777;
+    }
+
+    .footer-brand p + p { margin-top: 0.5rem; }
+
+    .footer-brand a {
+      color: #888;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-brand a:hover { color: #fff; }
+
+    .footer-col h5 {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    .footer-col ul { list-style: none; }
+
+    .footer-col ul li { margin-bottom: 0.6rem; }
+
+    .footer-col ul li a {
+      font-size: 13.5px;
+      color: #888;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-col ul li a:hover { color: #fff; }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: #444;
+    }
+
+    .sm-row { display: flex; gap: 8px; }
+
+    .sm-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 0.5px solid #2a2a2a;
+      background: transparent;
+      color: #666;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .sm-icon:hover {
+      background: #fff;
+      color: #111;
+      border-color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .sm-icon svg { width: 15px; height: 15px; }
+
+    @media (max-width: 640px) {
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+
+/* Facts Section */
+.facts-section {
+  background-color: #f9f6f1;
+  padding: 50px 40px;
+}
+
+.facts-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #FECA57;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+/* Each Group - History, Campus etc */
+.facts-group {
+  margin-bottom: 36px;
+}
+
+.facts-group h3 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+}
+
+/* Each Row */
+.facts-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid #e8e8e8;
+  gap: 20px;
+}
+
+.facts-row:last-child {
+  border-bottom: none;
+}
+
+.facts-key {
+  font-size: 0.88rem;
+  color: #555;
+  flex: 1;
+}
+
+.facts-val {
+  font-size: 0.88rem;
+  color: #222;
+  font-weight: 500;
+  text-align: right;
+  flex: 1;
+}
+
+
+/* Gallery Section */
+.gallery-section {
+  padding: 40px;
+  background-color: #FFD600;
+}
+
+.gallery-section h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: maroon;
+  margin-bottom: 24px;
+}
+
+/* Outer Grid */
+.gallery-grid {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+  height: 500px;
+}
+
+/* LEFT - big image */
+.gallery-main {
+  flex: 2;
+  background-image: url("https://web.mit.edu/files/images/201806/MIT%20Flickr%20Library_1019-346-Photo%20by%20Jake%20Belcher_preview.jpeg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+  
+}
+
+/* RIGHT - 3x2 grid = 6 images */
+.gallery-small {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 6px;
+}
+
+.gallery-item-b {
+  background-image: url("https://web.mit.edu/files/images/201806/34892059462_ed9f614dc6_b.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+}
+
+.gallery-item-c {
+  background-image: url("https://web.mit.edu/files/images/201806/8020014540_c17fbac1b2_b.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+}
+
+.gallery-item-d {
+  background-image: url("https://web.mit.edu/files/images/201806/DSC7168.2-Photo%20by%20Christopher%20Harting_preview.jpeg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+}
+
+.gallery-item-e {
+  background-image: url("https://web.mit.edu/files/images/201806/Panorama%20view%20of%20MIT%20Campus-Photo%20by%20Dominick%20Reuter%20for%20the%20MIT%20News%20Office_preview.jpeg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+}
+
+.gallery-item-f {
+  background-image: url("https://web.mit.edu/files/images/201806/11408240256_b923060908_b_0.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+}
+
+.gallery-item-g {
+  background-image: url("https://web.mit.edu/files/images/201806/7691022756_122ba5b064_b_3.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+}
+
+/* BOTTOM - 1 full wide image */
+.gallery-bottom {
+  width: 100%;
+  height: 200px;
+  margin-top: 6px;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/MIT_Building_10%2C_Cambridge_MA.jpg/1280px-MIT_Building_10%2C_Cambridge_MA.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+
+      
